@@ -48,7 +48,7 @@ máquina:
 | --- | --- | --- |
 | npm | `npm i -g @promovaweb/discordfy` | a máquina já tem Node.js e você quer atualizar pelo npm |
 | GitHub Releases | página de releases de `promovaweb/discordfy` | servidor ou CI sem Node.js, com download direto do executável |
-| Skill do agente | `npx skills add promovaweb/discordfy` | instalar as instruções de uso no agente de IA, além do binário |
+| Skill do agente | `npx skills add promovaweb/discordfy -a claude-code -a codex -a antigravity-cli -a opencode` | instalar as instruções de uso no agente de IA, além do binário |
 
 Na página `https://github.com/promovaweb/discordfy/releases`, cada versão traz
 um executável por plataforma: `discordfy-linux-x64`, `discordfy-linux-arm64`,

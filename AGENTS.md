@@ -13,7 +13,7 @@ mensagens ricas sempre para um canal nomeado. O domínio fica em
 `webhooks`, a screen `webhooks` e as tools `discord_send`, `webhooks_list`,
 `webhook_test` e `webhook_edit` usam essa camada. A skill para os usuários
 fica em `skills/discordfy/` e é instalada com `npx skills add
-promovaweb/discordfy`. A URL do webhook é segredo: nunca entra em argument,
+promovaweb/discordfy -a claude-code -a codex -a antigravity-cli -a opencode`. A URL do webhook é segredo: nunca entra em argument,
 log, `--json` sem `--reveal` ou tool MCP; a TUI mostra o endereço mascarado e
 só revela com `v`. Os testes trocam o Discord por um servidor local com
 `DISCORDFY_API_BASE`.

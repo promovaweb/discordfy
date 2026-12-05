@@ -76,7 +76,7 @@ A skill ensina o agente a escolher o canal, montar a notificação e conferir
 o resultado:
 
 ```bash
-npx skills add promovaweb/discordfy
+npx skills add promovaweb/discordfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 ## Teste com um pedido

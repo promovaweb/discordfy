@@ -158,7 +158,7 @@ URL do webhook no chat: quando o canal não existe, ele pede que você rode
 máquina com:
 
 ```bash
-npx skills add promovaweb/discordfy
+npx skills add promovaweb/discordfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 A skill é uma só, `discordfy`, com um arquivo principal e oito referências

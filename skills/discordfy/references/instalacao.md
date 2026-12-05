@@ -97,7 +97,7 @@ reiniciado ou recarregar os servidores.
 ## Instalar esta skill
 
 ```bash
-npx skills add promovaweb/discordfy
+npx skills add promovaweb/discordfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 Para escolher os agentes, acrescente `-a claude-code -a codex -a opencode`;

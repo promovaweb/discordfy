@@ -28,7 +28,7 @@
     "typecheck": "bunx tsc --noEmit",
     "opencli": "bun run src/main.ts --opencli > docs/opencli.json",
     "opencli:check": "bun run scripts/check-opencli.ts",
-    "skills:install": "npx -y skills add https://github.com/promovaweb/termfy -y -a universal -a claude-code -a codex -a opencode -a cursor -a gemini-cli",
+    "skills:install": "npx -y skills add https://github.com/promovaweb/termfy -y -a universal -a claude-code -a codex -a antigravity-cli -a opencode -a cursor -a gemini-cli",
     "skills:update": "npx -y skills update -y -p",
     "skills:check": "bun run scripts/check-skills.ts",
     "init": "bun run scripts/init.ts",

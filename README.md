@@ -77,7 +77,7 @@ A skill `discordfy` ensina Claude Code, Codex, OpenCode e outros agentes a
 escolher o canal, montar o embed e enviar:
 
 ```bash
-npx skills add promovaweb/discordfy
+npx skills add promovaweb/discordfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 ## Primeiros passos
