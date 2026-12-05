@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "0.1.5",
-  "edition": "v0.1.5",
-  "generated_at": "2026-12-05T12:18:37Z",
-  "source_sha256": "a876998fdda405604ed64c6d012a8706f5775ff5770f34443ff994607a471e0a",
+  "version": "0.1.6",
+  "edition": "v0.1.6",
+  "generated_at": "2026-12-05T12:42:09Z",
+  "source_sha256": "3ba033e91d9c4579294fdeacdd2c63da1cbde62985704890398a6b933d9e139d",
   "sources": [
     ".ebook/build-ebook.mjs",
     ".ebook/epub.css",
@@ -34,12 +34,12 @@
   "document_metadata": {},
   "artifacts": {
     "pdf": {
-      "file": "Discordfy-Guia-do-Usuario-v0.1.5.pdf",
-      "sha256": "ba7a8b7e54a6f678ae11caddc681bfa61f2289117774399949a70002a045cc6f"
+      "file": "Discordfy-Guia-do-Usuario-v0.1.6.pdf",
+      "sha256": "6d621e46c22b8604a38fba49b016a3a78df6405871b0fd99cf67af5cf8b0a10f"
     },
     "epub": {
-      "file": "Discordfy-Guia-do-Usuario-v0.1.5.epub",
-      "sha256": "032c91a5ac2e827994a1d30003ba2c01c788a2109e7bdb24ce6109d3e2277b54"
+      "file": "Discordfy-Guia-do-Usuario-v0.1.6.epub",
+      "sha256": "cd61a7f9280a55f3662cf20d188ec3f18e1a432c748564d2b213462f9b695486"
     }
   }
 }
