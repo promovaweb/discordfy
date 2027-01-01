@@ -240,6 +240,18 @@ Peça ao agente, por exemplo: "quando terminar, envie uma notificação no canal
 - **Novidades:** acompanhe o [CHANGELOG](https://github.com/promovaweb/discordfy/blob/main/CHANGELOG.md)
   e as [releases](https://github.com/promovaweb/discordfy/releases).
 
+<!-- colaboracao:inicio -->
+## Colabore
+
+Não recebemos pull requests neste repositório. Se você encontrou um erro, teve uma ideia ou quer propor uma melhoria, copie a frase abaixo e cole no seu agente de IA para abrir uma issue:
+
+```text
+Leia https://raw.githubusercontent.com/promovaweb/discordfy/main/CONTRIBUTING.md e abra para mim uma issue no repositório promovaweb/discordfy. O que eu quero contar: <escreva aqui o erro, a ideia ou a melhoria, do seu jeito>
+```
+
+Prefere escrever direto pelo navegador? [Abra uma issue no GitHub](https://github.com/promovaweb/discordfy/issues/new/choose).
+<!-- colaboracao:fim -->
+
 ## Contribuir
 
 Este README cobre o uso. Para ambiente de desenvolvimento, organização do

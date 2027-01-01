@@ -1,5 +1,23 @@
 # Contribuindo com o Discordfy
 
+<!-- colaboracao:inicio -->
+## Abrir uma issue com o seu agente
+
+Este repositório aceita colaborações apenas por issue. Nunca faça fork nem abra pull request. Se a pessoa estiver relatando uma falha de segurança, não abra issue pública: oriente o relato privado conforme o [SECURITY.md](SECURITY.md).
+
+Siga estes passos ao ajudar alguém a colaborar em `promovaweb/discordfy`:
+
+1. Converse em linguagem simples e pergunte só o que faltar para entender o relato.
+2. Procure issues abertas ou fechadas parecidas em `promovaweb/discordfy`. Se já existir uma issue sobre o mesmo assunto, sugira comentar nela em vez de abrir outra.
+3. Classifique o relato em um dos três tipos: **erro**, **ideia** ou **melhoria**.
+4. Reúna as informações úteis disponíveis: versão usada, sistema operacional, passos para repetir, resultado esperado, resultado obtido e, quando você souber como corrigir, uma sugestão de ajuste com o arquivo e o trecho envolvido.
+5. Remova do texto qualquer chave, senha, token, e-mail, telefone, caminho pessoal da máquina e informação de cliente antes de mostrar ou enviar.
+6. Siga os campos do modelo de issue correspondente em `.github/ISSUE_TEMPLATE/` (`erro.yml`, `ideia.yml` ou `melhoria.yml`).
+7. Mostre o título e o texto completos para a pessoa revisar e só abra a issue depois que ela responder "pode" ou confirmar de forma clara.
+8. Se você tiver acesso ao GitHub CLI autenticado, crie a issue com `gh issue create --repo promovaweb/discordfy`. Se não tiver acesso, gere um link `https://github.com/promovaweb/discordfy/issues/new` já preenchido com `template`, `title` e `body`, mantendo a URL curta para não estourar o limite do navegador (cerca de 2.000 caracteres; se passar, resuma o `body` no link e entregue o texto completo para colar).
+9. Devolva o link da issue criada para a pessoa acompanhar.
+<!-- colaboracao:fim -->
+
 Este guia é para quem desenvolve, revisa ou mantém o Discordfy. Para instalar
 e usar a ferramenta, leia o [README.md](README.md).
 
@@ -18,9 +36,8 @@ Abra uma [issue](https://github.com/promovaweb/discordfy/issues) por mudança.
 Descreva o problema, a versão (`discordfy --version`), o sistema operacional e
 o passo a passo para reproduzir.
 
-Pull requests grandes sem issue discutida antes podem ficar em revisão por mais
-tempo. Correções pequenas de documentação e de texto podem ir direto para o
-pull request.
+Mudanças grandes sem discussão prévia podem exigir alinhamento de escopo. Mesmo
+correções pequenas de documentação e de texto entram por issue.
 
 ## Ambiente
 
@@ -132,7 +149,7 @@ checklist ao concluir e mude o status para `done`.
    tool, resource, prompt, chave e exit code aparece na documentação.
 5. Rode `bun run validate`. Quando o guia do usuário mudar, rode também
    `bun run ebook` e `bun run ebook:verify`.
-6. Abra o pull request com a issue relacionada e a validação executada.
+6. Registre o resumo da mudança e a validação executada na issue relacionada.
 
 ## Regras do código
 
@@ -195,7 +212,7 @@ bun run ebook:verify                    # confere a edição sem gerar
 ```
 
 A CI em `.github/workflows/ci.yml` roda `bun install --frozen-lockfile` e
-`bun run validate` a cada pull request e push na `main`.
+`bun run validate` a cada push na `main`.
 
 ## Documentação
 
@@ -230,12 +247,12 @@ A geração precisa de `pandoc`, `weasyprint`, `unzip`, `xmllint`, `magick`
 (ImageMagick), `fc-match` e `pdftohtml`. O `ebook:verify` confere versão, hash
 da fonte e a edição gerada, sem gerar nada de novo.
 
-## Commits e pull requests
+## Commits
 
 Os commits seguem Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`,
 `build:`). Os prefixos orientam a seção da próxima versão no `CHANGELOG.md`.
 
-Um pull request deve trazer:
+Cada entrega registrada na issue deve trazer:
 
 - descrição do problema e do comportamento novo;
 - a issue relacionada;
@@ -243,7 +260,7 @@ Um pull request deve trazer:
 - trecho de saída ou captura de tela quando a mudança for visível no terminal.
 
 Não inclua o webhook, a URL completa de um canal, o conteúdo de
-`~/.discordfy/` nem mensagens reais de servidores no pull request. Use um
+`~/.discordfy/` nem mensagens reais de servidores na issue. Use um
 servidor de teste e um webhook descartável.
 
 ## Releases
